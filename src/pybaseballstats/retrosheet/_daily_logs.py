@@ -6,8 +6,12 @@ from typing import Literal, TypeAlias
 
 import polars as pl
 
-from .._consts.retrosheet_tables import PLAY_COLUMNS, PLAYER_LOG_COLUMNS, daily_type
-from .._utils.retrosheet_archives import (
+from pybaseballstats._consts.retrosheet_tables import (
+    PLAY_COLUMNS,
+    PLAYER_LOG_COLUMNS,
+    daily_type,
+)
+from pybaseballstats._utils.retrosheet_archives import (
     DAILY,
     PLAYS,
     ROOT,
@@ -17,7 +21,7 @@ from .._utils.retrosheet_archives import (
     named_link,
     season_links,
 )
-from ._common import (
+from pybaseballstats.retrosheet._common import (
     ArchivePath,
     Result,
     _enum,
